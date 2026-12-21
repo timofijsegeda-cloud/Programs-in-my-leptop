@@ -11,9 +11,4 @@ for line in core.stdout.splitlines():
     if name in core_names:
         system_packages.append(name)
         if system_pacages:
-            subprocess.run(['sudo', 'pacman', '-S'] + system_packages)
-
-
-
-
-
+            subprocess.run(['sudo', 'pacman', '-S', '-y'] + system_packages)
