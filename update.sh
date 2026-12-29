@@ -1,6 +1,8 @@
-up=checkupdates
+up=$(checkupdates)
 
 if [ $up.stdout -eq 0 ]; then
-       sudo pacman -Syu
+	$(sudo pacman -Syu)
 else
- pass	
+	:
+fi
+done
